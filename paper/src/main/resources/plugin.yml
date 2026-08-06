@@ -13,6 +13,6 @@ permissions:
   clientcrasher.crash:
     description: Allows the use of /crash
     default: op
-  clientcrasher.alwayscrash:
+  clientcrasher.crashban:
     description: Allows the use of /alwayscrash
     default: op
