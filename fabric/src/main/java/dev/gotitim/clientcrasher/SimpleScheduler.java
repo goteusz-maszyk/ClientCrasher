@@ -1,4 +1,4 @@
-package me.gotitim.clientcrasher;
+package dev.gotitim.clientcrasher;
 
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import org.apache.commons.lang3.tuple.MutablePair;

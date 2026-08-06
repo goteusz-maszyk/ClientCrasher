@@ -3,18 +3,16 @@ version: '${version}'
 
 description: A new, better way to punish cheaters.
 
-main: dev.gotitim.clientcrasher.ClientCrasherPaper
+main: dev.gotitim.clientcrasher.ClientCrasher
 api-version: '${minecraft_version}'
 load: POSTWORLD
 
 authors: [ gotitim ]
 
-commands:
-  crash:
-    description: Crash player's game
-    usage: "§cUsage: /crash <player>"
-  alwayscrash:
-    description: Add/remove entry from always crashing list
-    usage: "§cUsage: /alwayscrash <nick/uuid>"
-    aliases:
-      - crashban
+permissions:
+  clientcrasher.crash:
+    description: Allows the use of /crash
+    default: op
+  clientcrasher.alwayscrash:
+    description: Allows the use of /alwayscrash
+    default: op
